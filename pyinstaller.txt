@@ -1,0 +1,2 @@
+cd 'C:\Users\Jerry\Desktop\Crosshair'
+pyinstaller --onefile --windowed --icon=assets\\icons\\64x64\\crosshair.ico --add-data "assets\\icons\\crosshair.png;assets\\icons" crosshair.py
